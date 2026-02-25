@@ -1,0 +1,10 @@
+flask
+flask-cors
+gunicorn
+opencv-python-headless
+mediapipe
+numpy
+joblib
+scikit-learn
+torch
+torchvision
